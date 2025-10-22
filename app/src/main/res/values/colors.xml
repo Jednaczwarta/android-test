@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brownge">#711111</color>
+    <color name="blueish">#8774D3E6</color>
+    <color name="purple">#64217C</color>
+    <color name="orange">#D9652C</color>
+    <color name="green">#268923</color>
+    <color name="lime">#A5D33F</color>
+    <color name="skin">#DBCEA5</color>
+    <color name="blue">#3E7BC3</color>
+    <color name="pink">#F03FD3</color>
+    <color name="red">#ED2020</color>
+</resources>

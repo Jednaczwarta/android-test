@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <View
+            android:layout_width="50dp"
+            android:layout_height="150dp"
+            android:background="@color/brownge"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:orientation="horizontal">
+                
+                <View
+                    android:layout_width="140dp"
+                    android:layout_height="100dp"
+                    android:background="@color/purple"/>
+
+                <View
+                    android:layout_width="90dp"
+                    android:layout_height="100dp"
+                    android:background="@color/orange"/>
+
+                <View
+                    android:layout_width="135dp"
+                    android:layout_height="100dp"
+                    android:background="@color/purple"/>
+                
+            </LinearLayout>
+            
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@color/blueish"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        
+        <LinearLayout
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/grupa"
+                android:textSize="25sp"/>
+
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/_1"
+                android:textSize="25sp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="190dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/imi_nazwisko"
+                android:textAlignment="center"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/klasa"
+                android:textAlignment="center"/>
+
+        </LinearLayout>
+
+        
+    </LinearLayout>
+
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/green"
+        android:columnCount="5">
+
+        <View
+            android:layout_width="65dp"
+            android:layout_height="25dp"
+            android:background="@color/black"
+            android:layout_column="0"
+            android:layout_margin="10dp"/>
+
+        <View
+            android:layout_width="65dp"
+            android:layout_height="25dp"
+            android:background="@color/black"
+            android:layout_column="1"
+            android:layout_margin="10dp"/>
+
+        <View
+            android:layout_width="65dp"
+            android:layout_height="25dp"
+            android:background="@color/black"
+            android:layout_column="2"
+            android:layout_margin="10dp"/>
+
+        <View
+            android:layout_width="65dp"
+            android:layout_height="25dp"
+            android:background="@color/black"
+            android:layout_column="3"
+            android:layout_margin="10dp"/>
+
+        <View
+            android:layout_width="50dp"
+            android:layout_height="25dp"
+            android:background="@color/black"
+            android:layout_column="4"
+            android:layout_margin="10dp"/>
+
+    </GridLayout>
+
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:background="@color/lime"/>
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="310dp"
+        android:orientation="vertical"
+        android:background="@color/skin"/>
+
+
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="360dp"
+            android:layout_height="360dp"
+            android:layout_gravity="bottom"
+            android:background="@color/blue">
+
+            <View
+                android:layout_width="300dp"
+                android:layout_height="150dp"
+                android:background="@color/pink"/>
+
+            <View
+                android:layout_width="160dp"
+                android:layout_height="80dp"
+                android:background="@color/red"/>
+
+
+
+        </FrameLayout>
+
+
+    </FrameLayout>
+
+
+</LinearLayout>
