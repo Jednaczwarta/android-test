@@ -1,6 +1,9 @@
 package com.example.sprawdzian1;
 
+import android.content.Context;
 import android.os.Bundle;
+import android.widget.Button;
+import android.widget.CheckBox;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -21,4 +24,6 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
     }
+
+    CheckBox checkBox = findViewById(R.id.CB);
 }
